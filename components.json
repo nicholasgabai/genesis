@@ -1,0 +1,48 @@
+{
+  "format": "source inventory 1",
+  "distribution": "local source candidate awaiting independent review",
+  "components": [
+    {
+      "id": "genesis",
+      "version": "1.0.0-alpha.1",
+      "origin": "GENESIS Project",
+      "license": "MIT",
+      "role": "native worker, Python controller, verifiers, synthetic examples, documentation",
+      "vendoredDependencies": [],
+      "bundled": true,
+      "notice": "LICENSE"
+    },
+    {
+      "id": "rustc-cargo-std",
+      "version": "1.100.1",
+      "origin": "operator toolchain",
+      "license": "Rust project MIT or Apache-2.0 with component-specific notices",
+      "role": "build and native standard library",
+      "bundled": false
+    },
+    {
+      "id": "cpython-stdlib",
+      "version": "3.13.5",
+      "origin": "operator toolchain",
+      "license": "PSF license with component-specific notices",
+      "role": "operator and verification",
+      "bundled": false
+    },
+    {
+      "id": "linux-libc-linker",
+      "version": "platform supplied",
+      "origin": "operator system",
+      "license": "system component terms",
+      "role": "native build and runtime",
+      "bundled": false
+    },
+    {
+      "id": "bash-coreutils",
+      "version": "platform supplied",
+      "origin": "operator system",
+      "license": "system component terms",
+      "role": "documented build and checksum commands",
+      "bundled": false
+    }
+  ]
+}

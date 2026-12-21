@@ -1,0 +1,15 @@
+/target/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.tar
+*.core
+core
+core.*
+.DS_Store
+.idea/
+.vscode/

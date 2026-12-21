@@ -1,0 +1,7 @@
+[package]
+name="genesis"
+version="1.0.0-alpha.1"
+edition="2024"
+publish=false
+license="MIT"
+description="Bounded synthetic universe simulation and independently checked scientific search"

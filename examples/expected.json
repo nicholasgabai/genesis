@@ -1,0 +1,30 @@
+{
+  "math": [
+    "608335a26b21894e51dfdb9cdda9f434b821cfb6bc2330a177fb81866649465b"
+  ],
+  "smoke": [
+    "11aa236ef6870a68c7a159bd1bc8f3d5938e89ed9ff7f4c5a8b6b387758650e8"
+  ],
+  "one": [
+    "ea5bc0ec1e0262c7dcd2d61bb11a818749aeb26a2ab5e2dd4d8f4600e8645570",
+    "fdff9f9e1dc19477d2818604a39a75f97ac24782e405e36f12dd6637d4a9da89",
+    "730053662bad294bbb67ec738a36b5d78e23620d7bd7560f5d993547d9bf2518",
+    "76030d3c940bbd74199336302c100af312136c970312451c248afbdbfb946d8d",
+    "d22d3ac9b7f4dbb0379f3af3b182129c08f02b06cbb93e9a9fee139edeb2916f",
+    "06a229f86342a680031fd2a1d058a6026d8ba49cf6a5f5ebf308b93f1ea9d1a9"
+  ],
+  "counts": {
+    "finite-fit": 42,
+    "ambiguous": 18,
+    "contradicted": 12,
+    "unresolved": 12
+  },
+  "gains": [
+    4,
+    2,
+    5,
+    1,
+    3,
+    1
+  ]
+}
